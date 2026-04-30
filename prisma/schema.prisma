@@ -1,0 +1,49 @@
+// Using the new "prisma-client" generator (Prisma 6+) instead of the legacy
+// "prisma-client-js" generator. The new generator emits a WASM-backed runtime
+// that does not require a platform-specific native binary, which is necessary
+// here because the development machine is Windows ARM64 (Prisma's "windows"
+// native binary is x86-64-only). Production (Vercel x64 Linux) works either
+// way; this is the most portable path.
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String     @id @default(cuid())
+  name      String
+  email     String     @unique
+  documents Document[] @relation("OwnedDocs")
+  shares    Share[]
+  createdAt DateTime   @default(now())
+}
+
+model Document {
+  id        String   @id @default(cuid())
+  title     String   @default("Untitled document")
+  content   String   @default("")
+  ownerId   String
+  owner     User     @relation("OwnedDocs", fields: [ownerId], references: [id], onDelete: Cascade)
+  shares    Share[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([ownerId])
+}
+
+model Share {
+  id         String   @id @default(cuid())
+  documentId String
+  userId     String
+  document   Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+
+  @@unique([documentId, userId])
+  @@index([userId])
+}
