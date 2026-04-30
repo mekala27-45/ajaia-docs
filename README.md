@@ -2,8 +2,9 @@
 
 A lightweight, Google Docs–style collaborative editor built for the Ajaia Technical Program & Project Manager / AI Implementation Manager assessment. Built in roughly four hours with deliberate, called-out scope cuts.
 
-**Live URL:** _filled in on submission — see `SUBMISSION.md`_
-**Walkthrough video:** _filled in on submission — see `SUBMISSION.md`_
+**Live URL:** <https://ajaia-docs-n9hwruqle-mekala27-45s-projects.vercel.app>
+**Walkthrough video:** <https://www.loom.com/share/fbdadd59e9ca477bbaa2123bf75e83df>
+**Source code:** <https://github.com/mekala27-45/ajaia-docs>
 
 ## What works end to end
 

@@ -5,8 +5,11 @@ Role: **Technical Program & Project Manager / AI Implementation Manager**
 
 ## Live deployment
 
-- **Live URL:** _TODO — Vercel app URL_
-- **Walkthrough video:** _TODO — Loom link_
+- **Live URL:** <https://ajaia-docs-n9hwruqle-mekala27-45s-projects.vercel.app>
+- **Walkthrough video:** <https://www.loom.com/share/fbdadd59e9ca477bbaa2123bf75e83df>
+- **Source code (GitHub):** <https://github.com/mekala27-45/ajaia-docs>
+
+> The live URL is hosted on Vercel free tier with the production database on Neon free tier. No credentials are required to test — the simulated user switcher in the top-right header lets reviewers walk the entire share flow in one browser tab.
 
 ## Test accounts (no login required)
 

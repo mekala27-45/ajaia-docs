@@ -1,0 +1,32 @@
+Ajaia Docs — Submission Links
+Candidate: Ajay Mekala (mekalaajayk@gmail.com)
+Role: Technical Program & Project Manager / AI Implementation Manager
+
+Live deployment (Vercel):
+  https://ajaia-docs-n9hwruqle-mekala27-45s-projects.vercel.app
+
+Walkthrough video (Loom, ~5 min):
+  https://www.loom.com/share/fbdadd59e9ca477bbaa2123bf75e83df
+
+Source code (GitHub):
+  https://github.com/mekala27-45/ajaia-docs
+
+Test accounts (no login required — switch via top-right dropdown):
+  Alice Chen        alice@ajaia.test     (owner of seeded "Welcome to Ajaia Docs")
+  Bob Patel         bob@ajaia.test
+  Charlie Rodriguez charlie@ajaia.test
+
+3-minute evaluation path:
+  1. Open the live URL — you're auto-acting as Alice
+  2. Click "Welcome to Ajaia Docs" — try the toolbar (B / I / U / H1-H3 / lists)
+  3. Click Share → grant Bob access → Done
+  4. Top-right dropdown → switch to Bob → reload → see doc under "Shared with you"
+  5. Bob can edit; Share button is hidden (owner-only)
+  6. Switch back to Alice — autosave preserved Bob's edits
+
+Documents in this folder:
+  README.md         Setup, run, deploy, tech stack
+  ARCHITECTURE.md   What was built, what was cut, why, what to build next
+  AI_WORKFLOW.md    AI tools used, where AI sped me up, where I rejected AI output
+  SUBMISSION.md     This index file (markdown version)
+  ajaia-docs.zip    Source code (excluding node_modules, .next, .env)
